@@ -1,0 +1,18 @@
+# Core
+python-dotenv
+streamlit
+
+# LangChain & Groq
+langchain
+langchain-community
+langchain-core
+langchain-groq
+
+# Database connectors
+mysql-connector-python
+psycopg2-binary
+pyodbc
+cx_Oracle
+
+# Utils
+sqlalchemy
